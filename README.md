@@ -6,7 +6,7 @@ SAVORA is a cinematic luxury restaurant web experience built around modern Indon
 
 ## ✦ Live Experience
 
-**Live Demo:** _Add your Vercel URL here_
+**[View Live Website](https://savora-modern-indonesian-dining.vercel.app/)**
 
 **Repository:** `savora-modern-indonesian-dining`
 
