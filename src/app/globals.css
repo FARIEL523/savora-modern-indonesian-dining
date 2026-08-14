@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #F3EEE5;
+  --brown: #211914;
+  --olive: #293126;
+  --gold: #B59A68;
+  --beige: #D8CCBA;
+}
+
+@theme {
+  --color-savora-ivory: var(--ivory);
+  --color-savora-brown: var(--brown);
+  --color-savora-olive: var(--olive);
+  --color-savora-gold: var(--gold);
+  --color-savora-beige: var(--beige);
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", "Playfair Display", serif;
+  --font-sans: var(--font-manrope), "Manrope", "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: auto !important;
+  background-color: var(--brown);
+  color: var(--ivory);
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--brown);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--brown);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+}
+
+/* Color Helper Utility Classes */
+.bg-savora-ivory { background-color: var(--ivory); }
+.bg-savora-brown { background-color: var(--brown); }
+.bg-savora-olive { background-color: var(--olive); }
+.bg-savora-gold { background-color: var(--gold); }
+.bg-savora-beige { background-color: var(--beige); }
+
+.text-savora-ivory { color: var(--ivory); }
+.text-savora-brown { color: var(--brown); }
+.text-savora-olive { color: var(--olive); }
+.text-savora-gold { color: var(--gold); }
+.text-savora-beige { color: var(--beige); }
+
+.border-savora-gold { border-color: var(--gold); }
+.border-savora-gold\/30 { border-color: rgba(181, 154, 104, 0.3); }
+.border-savora-gold\/20 { border-color: rgba(181, 154, 104, 0.2); }
+.border-savora-brown\/20 { border-color: rgba(33, 25, 20, 0.2); }
+.border-savora-ivory\/20 { border-color: rgba(243, 238, 229, 0.2); }
+
+/* Typography Helper Classes */
+.font-serif {
+  font-family: var(--font-cormorant), "Cormorant Garamond", "Playfair Display", Georgia, serif;
+}
+.font-sans {
+  font-family: var(--font-manrope), "Manrope", "Inter", system-ui, sans-serif;
+}
+
+/* Lenis Smooth Scroll Rules */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Line clamp helpers */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--gold);
+  color: var(--brown);
+}
